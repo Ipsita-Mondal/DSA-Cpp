@@ -1,0 +1,8 @@
+# compiled output
+a.out
+*.o
+*.out
+*.exe
+cpp/*
+!cpp/*.cpp
+.DS_Store
